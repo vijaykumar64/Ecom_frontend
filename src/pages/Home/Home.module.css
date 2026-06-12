@@ -1,0 +1,245 @@
+.page { background: #f8fafc; }
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  padding: 80px 24px 100px;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  transition: background 0.6s;
+}
+
+.heroContent { max-width: 680px; margin: 0 auto; position: relative; z-index: 1; }
+
+.heroEyebrow {
+  display: inline-block;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(4px);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1.15;
+  margin: 0 0 16px;
+}
+
+.heroSub {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 32px;
+}
+
+.searchBar {
+  display: flex;
+  max-width: 520px;
+  margin: 0 auto 24px;
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+}
+
+.searchInput {
+  flex: 1;
+  padding: 14px 20px;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+
+.searchBtn {
+  padding: 14px 28px;
+  background: #1e293b;
+  color: #fff;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.searchBtn:hover { background: #0f172a; }
+
+.heroCta {
+  display: inline-block;
+  padding: 12px 28px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  border: 2px solid rgba(255,255,255,0.6);
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.heroCta:hover { background: rgba(255,255,255,0.3); }
+
+.heroSlides {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.4);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.dotActive { background: #fff; transform: scale(1.3); }
+
+/* Categories */
+.categories {
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.categories .container {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  scrollbar-width: none;
+}
+
+.catPill {
+  white-space: nowrap;
+  padding: 8px 18px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #475569;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.catPill:hover {
+  background: #6366f1;
+  color: #fff;
+  border-color: #6366f1;
+}
+
+/* Sections */
+.section { padding: 56px 0; }
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.sectionHeader h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.viewAll {
+  background: none;
+  border: none;
+  color: #6366f1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* Promo Banner */
+.promoBanner { background: #fff; padding: 0 0 16px; }
+
+.promoCard {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  border-radius: 20px;
+  padding: 32px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: #fff;
+  flex-wrap: wrap;
+}
+
+.promoCard h3 { font-size: 1.4rem; font-weight: 800; margin-bottom: 4px; }
+.promoCard p  { opacity: 0.9; }
+
+.promoBtn {
+  padding: 12px 28px;
+  background: #fff;
+  color: #6366f1;
+  border: none;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.2s;
+}
+
+.promoBtn:hover { transform: scale(1.04); }
+
+/* Features */
+.features {
+  background: #fff;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 0;
+}
+
+.features .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.featureCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+}
+
+.featureIcon { font-size: 1.8rem; flex-shrink: 0; }
+
+.featureCard strong {
+  display: block;
+  font-size: 0.95rem;
+  color: #1e293b;
+  margin-bottom: 2px;
+}
+
+.featureCard p { font-size: 0.82rem; color: #64748b; margin: 0; }
+
+@media (max-width: 600px) {
+  .hero { padding: 60px 16px 80px; }
+  .searchBar { border-radius: 12px; }
+  .promoCard { flex-direction: column; text-align: center; }
+}

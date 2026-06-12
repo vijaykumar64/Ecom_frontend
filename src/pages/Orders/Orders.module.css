@@ -1,0 +1,90 @@
+.page { background: #f8fafc; padding: 40px 0; min-height: calc(100vh - 64px); }
+
+.container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+.container h1 { font-size: 1.8rem; font-weight: 800; color: #1e293b; margin: 0 0 28px; }
+
+.list { display: flex; flex-direction: column; gap: 12px; }
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px;
+  cursor: pointer;
+  transition: background 0.15s;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cardHeader:hover { background: #f8fafc; }
+
+.orderInfo { display: flex; flex-direction: column; gap: 4px; }
+
+.orderId { font-size: 0.95rem; font-weight: 700; color: #1e293b; }
+
+.date { font-size: 0.8rem; color: #94a3b8; }
+
+.orderMeta { display: flex; align-items: center; gap: 16px; }
+
+.statusBadge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.total { font-size: 1rem; font-weight: 800; color: #1e293b; }
+
+.chevron { font-size: 0.75rem; color: #94a3b8; }
+
+.cardBody {
+  border-top: 1px solid #f1f5f9;
+  padding: 20px 22px;
+  background: #fafafa;
+}
+
+.itemsTable { border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; margin-bottom: 12px; }
+
+.tableHead {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 16px;
+  padding: 10px 16px;
+  background: #f1f5f9;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 16px;
+  padding: 10px 16px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.88rem;
+  color: #1e293b;
+}
+
+.tableRow:nth-child(even) { background: #f8fafc; }
+
+.address { font-size: 0.85rem; color: #64748b; margin: 0; }
+
+.empty {
+  text-align: center;
+  padding: 120px 20px;
+  color: #64748b;
+}
+
+.empty span { font-size: 4rem; display: block; margin-bottom: 20px; }
+.empty h2   { font-size: 1.5rem; color: #1e293b; margin-bottom: 8px; }

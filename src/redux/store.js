@@ -1,0 +1,16 @@
+import { configureStore } from '@reduxjs/toolkit';
+import authReducer from './authSlice';
+import cartReducer from './cartSlice';
+import productReducer from './productSlice';
+import notificationReducer from './notificationSlice';
+
+const store = configureStore({
+  reducer: {
+    auth: authReducer,
+    cart: cartReducer,
+    products: productReducer,
+    notifications: notificationReducer,
+  },
+});
+
+export default store;

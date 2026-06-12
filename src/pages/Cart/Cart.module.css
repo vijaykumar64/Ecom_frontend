@@ -1,0 +1,113 @@
+.page { background: #f8fafc; padding: 40px 0; min-height: calc(100vh - 64px); }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 0 0 28px;
+}
+
+.title span { font-size: 1.1rem; color: #64748b; font-weight: 500; }
+
+.layout { display: grid; grid-template-columns: 1fr 340px; gap: 28px; align-items: start; }
+
+.itemList { display: flex; flex-direction: column; gap: 12px; }
+
+.summary {
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  position: sticky;
+  top: 84px;
+}
+
+.summary h2 { font-size: 1.1rem; font-weight: 800; color: #1e293b; margin: 0 0 20px; }
+
+.summaryLine {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 10px;
+}
+
+.free { color: #16a34a; font-weight: 700; }
+
+.freeShipMsg {
+  font-size: 0.78rem;
+  color: #f59e0b;
+  margin: 4px 0 10px;
+  background: #fffbeb;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.divider { border: none; border-top: 1px solid #e2e8f0; margin: 16px 0; }
+
+.totalLine {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.checkoutBtn {
+  width: 100%;
+  padding: 14px;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 12px;
+}
+
+.checkoutBtn:hover { background: #4f46e5; }
+
+.continueLink {
+  display: block;
+  text-align: center;
+  color: #6366f1;
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.continueLink:hover { text-decoration: underline; }
+
+.empty {
+  text-align: center;
+  padding: 120px 20px;
+  color: #64748b;
+}
+
+.empty span { font-size: 4rem; display: block; margin-bottom: 20px; }
+.empty h2   { font-size: 1.5rem; color: #1e293b; margin-bottom: 8px; }
+.empty p    { margin-bottom: 28px; }
+
+.shopBtn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.shopBtn:hover { background: #4f46e5; }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+  .summary { position: static; }
+}

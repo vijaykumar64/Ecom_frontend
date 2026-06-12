@@ -1,0 +1,22 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.body {
+  flex: 1;
+  display: flex;
+}
+
+.main {
+  flex: 1;
+  padding: 32px;
+  background: #f8fafc;
+  overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+  .body { flex-direction: column; }
+  .main { padding: 20px 16px; }
+}
